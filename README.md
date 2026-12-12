@@ -2,6 +2,10 @@
 
 # Laravel Rust Open Hours
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-open-hours?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-open-hours/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-open-hours/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-open-hours/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-open-hours?style=flat-square)](LICENSE.md)
+
 A business's opening hours for a [Laravel for Rust](https://laravel.com/rust/docs) app: a weekly schedule, holidays and special dates (once or every year) and a timezone, stored as a settings group, with open/closed answers, the next opening or closing time and a status line.
 
 A Rust take on [jeffersongoncalves/laravel-open-hours](https://github.com/jeffersongoncalves/laravel-open-hours), the base of [filament-open-hours](https://github.com/jeffersongoncalves/filament-open-hours). Its own schedule engine replaces spatie/opening-hours; the settings rows are the PHP package's (group `open-hours`), read and written with [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them. Same design as [laravel-go-open-hours](https://github.com/jeffersongoncalves/laravel-go-open-hours).
