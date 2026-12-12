@@ -1,0 +1,21 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-open-hours"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Opening hours for Laravel for Rust: weekly schedule, holidays and special dates, timezone, open/closed status and next opening or closing, stored as settings"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-open-hours"
+keywords = ["laravel", "opening-hours", "schedule", "business-hours"]
+
+[lib]
+name = "laravel_rust_open_hours"
+
+[dependencies]
+jeffersongoncalves-laravel-rust-settings = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-settings" }
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
